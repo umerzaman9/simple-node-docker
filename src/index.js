@@ -3,5 +3,6 @@ console.log(`Hello, Docker! Current day and date: ${new Date()
             { 
                 dateStyle: 'medium', 
                 timeStyle: 'medium', 
-                hour12: true 
+                hour12: true,
+                timeZone: 'Asia/Karachi'
             })}`);
