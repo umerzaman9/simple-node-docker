@@ -1,4 +1,4 @@
-console.log(`Hello, Docker! Current day and date: ${new Date()
+console.log(`Hello, Docker! Current date and time is: ${new Date()
         .toLocaleString('en-US',
             { 
                 dateStyle: 'medium', 
